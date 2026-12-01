@@ -16,19 +16,12 @@ local blacklist = {
 ---@return data.LoaderPrototype
 local function make_copy(old_prototype, id)
   local new_prototype = table.deepcopy(old_prototype)
-  new_prototype.name = id .. "-" .. old_prototype.name
-  if mods["aai-loaders"] and old_prototype.name:find("aai%-") then
-    local name = AAILoaders.make_tier {
-      name = id .. (old_prototype.name == "aai-loader" and "" or "-" .. old_prototype.name:sub(5, -8)),
-      transport_belt = "transport-belt",
-      fluid = settings.startup["aai-loaders-mode"].value == "lubricated" and data.raw["storage-tank"][old_prototype.name .. "-pipe"] and data.raw["storage-tank"][old_prototype.name .. "-pipe"].fluid_box.filter or nil,
-      fluid_per_minute = settings.startup["aai-loaders-mode"].value == "lubricated" and data.raw["storage-tank"][old_prototype.name .. "-pipe"] and data.raw["storage-tank"][old_prototype.name .. "-pipe"].fluid_box.volume - 100 or nil,
-      recipe = {},
-      unlubricated_recipe = {}
-    }.loader.name
-    data.raw.item[name] = nil
-    data.raw.recipe[name] = nil
-    new_prototype.name = name
+  new_prototype.name = old_prototype.name .. "-" .. id
+  if data.raw["storage-tank"][old_prototype.name .. "-pipe"] then
+    --- AAI compatibility
+    local new_pipe = table.deepcopy(data.raw["storage-tank"][old_prototype.name .. "-pipe"])
+    new_pipe.name = new_prototype.name .. "-pipe"
+    data:extend{new_pipe}
   end
   new_prototype.localised_name = old_prototype.localised_name or { "entity-name." .. old_prototype.name }
   new_prototype.localised_description = old_prototype.localised_description or { "entity-description." .. old_prototype.name }

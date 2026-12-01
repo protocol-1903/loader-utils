@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.2.4
+Date: ????
+  Changes:
+    - Updated AAI compatibility to not use AAILoaders.make_loader
+    - Suffix entity prototypes instead of prefixing them
+  Compatibility:
+    - Fixed issues with more quality scaling
+---------------------------------------------------------------------------------------------------
 Version: 1.2.3
 Date: 2026-11-21
   Changes:
