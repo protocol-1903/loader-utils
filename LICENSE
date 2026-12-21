@@ -1,20 +1,20 @@
 Sunset Protocol License
 (A non-commercial license with time-delayed MIT-adjacent fallback)
 
-Copyright (c) 2026 protocol_1903
+Copyright (c) {copyright year} {author}
 
 The purpose of this License is to encourage open collaboration while
 protecting actively maintained software against commercial exploitation and
-AI training, with a guaranteed transition to an MIT-adjacent License after a defined
-period of stewardship.
+AI training, with a guaranteed transition to an MIT-adjacent license after a
+defined period of stewardship.
 
 ## 1. Grant of License
 
 Subject to the terms and conditions of this License, permission is hereby
 granted, free of charge, to any person obtaining a copy of this software and
-associated documentation files (the "Software"), to use, copy, modify, merge,
-publish, and distribute the Software, and to permit persons to whom the
-Software is furnished to do so, subject to the following conditions:
+associated documentation files (the "Software"), to use, copy, publish, and
+distribute the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
 ## 2. Definitions
 
@@ -92,17 +92,25 @@ The Software or Derivative Works may not be sold, licensed for a fee, or
 otherwise distributed in whole or in part, in exchange for monetary
 compensation or any other form of consideration.
 
-## 5. Redistribution and Distribution Rights
+## 5. Derivative Works
 
-You may reproduce and distribute copies of the Software or any Derivative
-Works in whole or in part, in any medium, provided that you comply with all
-terms and conditions of this License.
+Notwithstanding any other provision of this License, you may not create or
+prepare any Derivative Work of the Software, in whole or in part, without the
+prior express written consent of the copyright holder.
 
-Any such distribution must include a complete copy of this License, must
-retain all copyright and license notices, and must provide appropriate
-attribution to the original author(s).
+No permission granted elsewhere in this License shall be construed as granting
+permission to create or prepare any Derivative Work without such consent.
+
+Any consent granted under this Section applies only to the person or entity,
+Derivative Work, and scope expressly identified by the copyright holder, and
+may not be transferred, sublicensed, or extended to any other person, entity,
+or Derivative Work except as expressly authorized by the copyright holder.
 
 ## 6. Attribution
+
+Any reproduction or distribution of the Software or an authorized Derivative
+Work must include a complete copy of this License, retain all copyright and
+license notices, and provide appropriate attribution to the original author(s).
 
 Attribution must include, at minimum:
 (a) the name of the original author(s),
@@ -114,14 +122,14 @@ by the original author(s).
 
 ## 7. Licensing of Derivative Works
 
-You may apply additional or different license terms to Derivative Works that
-you create, provided that such terms are consistent with, subordinate to, and
-do not restrict, override, or conflict with the requirements and limitations
-of this License as they apply to the Software or any portions thereof.
+For any Derivative Work created with the consent required by Section 5, you
+may apply additional or different license terms to that Derivative Work,
+provided that such terms are consistent with, subordinate to, and do not
+restrict, override, or conflict with the requirements and limitations of
+this License as they apply to the Software or any portions thereof.
 
 ## 8. Time-Limited MIT-Adjacent License Fallback
 
-Time-Limited License Fallback (Attribution-Preserving):
 Notwithstanding any other provision of this License, the Software shall
 automatically and irrevocably, upon the earliest of:
 (a) a period of 2 years from the date of the Most Recent Release; or
@@ -145,7 +153,7 @@ For the purposes of this License, **MIT License** refers to the following:
 
 MIT License
 
-Copyright (c) 2026 protocol_1903
+Copyright (c) {copyright year} {author}
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
